@@ -1,6 +1,6 @@
 # Session-Based & Sequential Recommendation with GRU4Rec in PyTorch
 
-A clean, modular implementation of GRU4Rec in PyTorch, evaluated on the MovieLens 100K dataset.
+A clean, modular educational implementation of GRU4Rec in PyTorch, evaluated on the MovieLens 100K dataset.
 
 Developed as part of foundational research in Sequential and Agentic Recommender Systems.
 
@@ -18,29 +18,28 @@ GRU4Rec uses a Gated Recurrent Unit (GRU) to model sequences of user interaction
 
 ## Project Structure
 
-\\\	ext
-gru4rec_project/
-??? data/
-?   ??? ml-100k/
-?       ??? u.data
-??? model.py
-??? train.py
-??? requirements.txt
-??? .gitignore
-??? README.md
-\\\
+sasrec_project/
+├── data/
+│   └── ml-100k/
+│       └── u.data
+├── model.py
+├── train.py
+├── requirements.txt
+├── .gitignore
+└── README.md
 
 ---
 
-## Experimental Results
+## Experimental Setup & Results
 
 - **Dataset:** MovieLens 100K
-- **Evaluation:** Chronological leave-one-out split, evaluated over the full item catalog (1,682 items).
+- **Evaluation:** Chronological leave-one-out split per user, evaluated over the full item catalog (1,682 items)
+- **Training Setup:** 10 epochs on CPU
 
-| Metric | Score (10 Epochs) |
-| :--- | :--- |
-| **Hit@10** | **0.0488** |
-| **NDCG@10** | **0.0223** |
+| Metric | Best Observed Score | Epoch |
+| :--- | :--- | :--- |
+| **Hit@10** | **0.0488** | Epoch 7 |
+| **NDCG@10** | **0.0223** | Epoch 6 |
 
 ---
 
@@ -48,17 +47,13 @@ gru4rec_project/
 
 ### 1. Environment Setup
 
-\\\powershell
 python -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
-\\\
 
 ### 2. Training and Evaluation
 
-\\\powershell
 python train.py
-\\\
 
 ---
 
@@ -71,6 +66,6 @@ python train.py
 
 ## Author
 
-**Reyhaneh Osouli**  
+Reyhaneh Osouli
 PhD Student in Software Engineering  
 GitHub: https://github.com/osouli-reyhaneh
